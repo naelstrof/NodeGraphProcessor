@@ -43,7 +43,7 @@ public class NodeGraphProcessorMenuItems {
 
         if (obj == null)
             return null;
-        path = AssetDatabase.GetAssetPath(obj.GetInstanceID());
+        path = AssetDatabase.GetAssetPath(obj.GetEntityId());
 
         if (path.Length > 0) {
             if (Directory.Exists(path))
