@@ -652,6 +652,94 @@ public class BaseGraph : ScriptableObject, ISerializationCallbackReceiver {
 
         return false;
     }
+    
+    public bool SetParameterValue(string parameterName, float value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
+    
+    public bool SetParameterValue(string parameterName, int value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
+    
+    public bool SetParameterValue(string parameterName, bool value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
+    
+    public bool SetParameterValue(string parameterName, Vector3 value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
+    
+    public bool SetParameterValue(string parameterName, Vector4 value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
+    
+    public bool SetParameterValue(string parameterName, Quaternion value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
+    
+    public bool SetParameterValue(string parameterName, Vector2 value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
+    
+    public bool SetParameterValue(string parameterName, Matrix4x4 value) {
+        var count = exposedParameters.Count;
+        for (var i = 0; i < count; i++) {
+            var parameter = exposedParameters[i];
+            if (parameter.name != parameterName) continue;
+            parameter.value = value;
+            return true;
+        }
+        return false;
+    }
 
     /// <summary>
     ///     Get the parameter value

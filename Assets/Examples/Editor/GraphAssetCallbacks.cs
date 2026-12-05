@@ -11,8 +11,8 @@ public class GraphAssetCallbacks {
     }
 
     [OnOpenAsset(0)]
-    public static bool OnBaseGraphOpened(int instanceID, int line) {
-        var asset = EditorUtility.InstanceIDToObject(instanceID) as BaseGraph;
+    public static bool OnBaseGraphOpened(EntityId instanceID, int line) {
+        var asset = EditorUtility.EntityIdToObject(instanceID) as BaseGraph;
 
         if (asset != null && AssetDatabase.GetAssetPath(asset).Contains("Examples")) {
             EditorWindow.GetWindow<AllGraphWindow>().InitializeGraph(asset);
